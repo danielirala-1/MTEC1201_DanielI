@@ -1,5 +1,5 @@
 //Daniel Irala
-// SS7_DanielI
+//SS7_DanielI
 //All of the planets in our solar system (Pluto is added even though its not one of the major planet, it is considered a dwarf planet. :p)
 
 let planetsX = [];
@@ -67,8 +67,8 @@ class Planet {
   }
 
   move() {
-    this.x += random(-5, 5);
-    this.y += random(-5, 5);
+    this.x += random(-8, 8);
+    this.y += random(-8, 8);
   }
   
 }
